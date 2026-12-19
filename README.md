@@ -1,5 +1,7 @@
 # Nucleus [![Build Status](https://travis-ci.org/sellerlabs/nucleus.svg?branch=master)](https://travis-ci.org/sellerlabs/nucleus) ![](https://img.shields.io/packagist/v/sellerlabs/nucleus.svg) [![](https://img.shields.io/badge/ApiGen-reference-blue.svg)](http://sellerlabs.github.io/nucleus)
 
+> **CI (2026-12-19):** Travis CI builds are turned off for this repository and there is no replacement CI.
+
 A standalone PHP utility library. Inspired heavily by similar projects like libphutil. Currently used in personal and work projects. Designed to make working wth PHP a little bit nicer and predictable.
 
 Requires HHVM 3.6 or PHP 5.6
